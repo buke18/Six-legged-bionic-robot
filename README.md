@@ -6,7 +6,7 @@
 
 
 ## **新手推荐使用Mixly 2.0图形化编程** 
-
+<div align="left">
 1. 使用前需要安装 ch340 驱动。 
 
    - CH340 驱动安装方式没有改变，参照原文档即可。 
@@ -55,5 +55,9 @@
 
 串口： 可以在串口监视器中查看串口数据。 
 
-如有疑问请发表即可
+装配好后图例：
+<img width="645" height="415" alt="image" src="https://github.com/user-attachments/assets/cb8de4e9-4da5-47be-82ca-bf2f7441985c" />
+
+
+✳如有疑问请发表即可
 
