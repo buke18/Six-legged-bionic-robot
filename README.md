@@ -1,5 +1,8 @@
-# Six-legged-bionic-robot
-Modeling files of hexapod bionic robots, their control methods, and algorithms
+<div align="center">
+
+# 😎😎Six-legged-bionic-robot多足、六足机器人🎶
+
+> *「This robot uses an Arduino AVR development board and core board for control, supports Bluetooth and WiFi communication, and supports the interaction of dozens of additional expansion sensors!。这款机器人使用ArduinoAVR 开发板和核心板进行控制，支持蓝牙和WiFi通信，支持额外数十种拓展传感器联动！🤷‍♂️」*
 
 ## **新手推荐使用Mixly 2.0图形化编程** 
 
@@ -50,4 +53,6 @@ Modeling files of hexapod bionic robots, their control methods, and algorithms
 上传： 可以将写好的代码上传到开发板中。 
 
 串口： 可以在串口监视器中查看串口数据。 
+
+如有疑问请发表即可
 
