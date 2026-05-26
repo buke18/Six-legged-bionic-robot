@@ -1,7 +1,7 @@
 # Six-legged-bionic-robot
 Modeling files of hexapod bionic robots, their control methods, and algorithms
 
-## **Mixly 2.0** 
+## **新手推荐使用Mixly 2.0图形化编程** 
 
 1. 使用前需要安装 ch340 驱动。 
 
