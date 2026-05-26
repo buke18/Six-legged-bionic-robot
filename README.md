@@ -1,8 +1,9 @@
 <div align="center">
 
-# 😎😎Six-legged-bionic-robot多足、六足机器人🎶
+# 😎😎"[Six-legged-bionic-robot多足、六足机器人](https://github.com/buke18/Six-legged-bionic-robot)" >🎶
 
 > *「This robot uses an Arduino AVR development board and core board for control, supports Bluetooth and WiFi communication, and supports the interaction of dozens of additional expansion sensors!。这款机器人使用ArduinoAVR 开发板和核心板进行控制，支持蓝牙和WiFi通信，支持额外数十种拓展传感器联动！🤷‍♂️」*
+
 
 ## **新手推荐使用Mixly 2.0图形化编程** 
 
